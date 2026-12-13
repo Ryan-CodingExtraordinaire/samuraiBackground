@@ -5,7 +5,7 @@
     "min": 6,
     "max": 14,
     "step": 1,
-    "value": 8,
+    "value": 7,
     "help": "Smaller characters reveal more detail but use more memory and time to redraw."
   },
   "figureSize": {
@@ -33,12 +33,21 @@
     "value": 100
   },
   "smokeBrightness": {
-    "text": "Smoke brightness",
+    "text": "Smoke intensity",
     "type": "slider",
     "min": 0,
     "max": 200,
     "step": 10,
     "value": 100
+  },
+  "shadingDepth": {
+    "text": "Samurai shading",
+    "type": "slider",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "value": 70,
+    "help": "Adjust the added tonal lighting. Zero gives the original flat silhouette."
   },
   "frameRate": {
     "text": "Maximum frames per second",
@@ -46,9 +55,9 @@
     "min": 5,
     "max": 60,
     "step": 1,
-    "value": 24
+    "value": 15
   },
-  "inkColor": { "text": "Samurai color", "type": "color", "value": "#e5d9c7" },
-  "smokeColor": { "text": "Smoke color", "type": "color", "value": "#b58670" },
-  "backgroundColor": { "text": "Background color", "type": "color", "value": "#090a0d" }
+  "inkColor": { "text": "Samurai color", "type": "color", "value": "#16161a" },
+  "smokeColor": { "text": "Smoke color", "type": "color", "value": "#222227" },
+  "backgroundColor": { "text": "Background color", "type": "color", "value": "#e5e3df" }
 }
