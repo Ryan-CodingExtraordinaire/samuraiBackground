@@ -1,0 +1,54 @@
+{
+  "characterSize": {
+    "text": "Character size",
+    "type": "slider",
+    "min": 6,
+    "max": 14,
+    "step": 1,
+    "value": 8,
+    "help": "Smaller characters reveal more detail but use more memory and time to redraw."
+  },
+  "figureSize": {
+    "text": "Samurai scale",
+    "type": "slider",
+    "min": 70,
+    "max": 120,
+    "step": 5,
+    "value": 100
+  },
+  "smokeDensity": {
+    "text": "Smoke density",
+    "type": "slider",
+    "min": 0,
+    "max": 200,
+    "step": 10,
+    "value": 100
+  },
+  "smokeSpeed": {
+    "text": "Smoke speed",
+    "type": "slider",
+    "min": 0,
+    "max": 200,
+    "step": 10,
+    "value": 100
+  },
+  "smokeBrightness": {
+    "text": "Smoke brightness",
+    "type": "slider",
+    "min": 0,
+    "max": 200,
+    "step": 10,
+    "value": 100
+  },
+  "frameRate": {
+    "text": "Maximum frames per second",
+    "type": "slider",
+    "min": 5,
+    "max": 60,
+    "step": 1,
+    "value": 24
+  },
+  "inkColor": { "text": "Samurai color", "type": "color", "value": "#e5d9c7" },
+  "smokeColor": { "text": "Smoke color", "type": "color", "value": "#b58670" },
+  "backgroundColor": { "text": "Background color", "type": "color", "value": "#090a0d" }
+}
